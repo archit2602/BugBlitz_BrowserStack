@@ -1,0 +1,9 @@
+{
+  "password": "testingisfun99",
+  "users": [
+    { "username": "demouser" },
+    { "username": "image_not_loading_user" },
+    { "username": "existing_orders_user" },
+    { "username": "fav_user" }
+  ]
+}
